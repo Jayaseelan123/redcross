@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Indian Red Cross Society</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        /* Home Page Specific Enhancements for high-fidelity mirroring */
+        .hero-slider {
+            position: relative;
+            height: 550px;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://www.indianredcross.org/ircs/images/banner1.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-text {
+            background: rgba(196, 22, 28, 0.9);
+            padding: 40px;
+            max-width: 600px;
+            margin-left: 5%;
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* Principles Section */
+        .principles-bg {
+            background-color: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .principle-card {
+            background: white;
+            padding: 25px 10px;
+            border-bottom: 5px solid var(--red);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .principle-card:hover {
+            transform: translateY(-10px);
+            background: var(--red);
+            color: white;
+        }
+
+        .principle-card h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Leadership Section */
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .leader-box {
+            display: flex;
+            background: white;
+            border: 1px solid #eee;
+            padding: 25px;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .leader-box img {
+            width: 110px;
+            height: 130px;
+            object-fit: cover;
+            margin-right: 20px;
+            border: 4px solid #f2f2f2;
+        }
+
+        .leader-info h3 {
+            color: var(--red);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .leader-info p {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #666;
+        }
+
+        /* Impact Section */
+        .impact-cta {
+            background: linear-gradient(rgba(196, 22, 28, 0.9), rgba(196, 22, 28, 0.9)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1500');
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 100px 0;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER & NAVIGATION -->
+<header class="header">
+  <nav class="navbar">
+
+    <!-- LOGO -->
+    <a href="index.html" class="logo-box">
+      <img src="images/IRCS-Logo-2.png" alt="IRCS Logo">
+    </a>
+
+    <!-- BURGER -->
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <!-- NAV LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+      <li class="nav-item">
+        <a href="index.html" class="nav-link active">HOME</a>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">ABOUT US ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="success-story.html">Success Story</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">WHAT WE DO ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="programs.html">Program Activities</a></li>
+          <li><a href="disaster-management.html">Disaster Management</a></li>
+          <li><a href="first-aid.html">First Aid</a></li>
+          <li><a href="youth-program.html">Youth Program</a></li>
+          <li><a href="health-project.html">Health Project</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item"><a href="blood-camp.html" class="nav-link">BLOOD CAMP</a></li>
+      <li class="nav-item"><a href="gallery.html" class="nav-link">GALLERY</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT US</a></li>
+     
+    </ul>
+
+  </nav>
+</header>
+
+    <!-- LEADERSHIP SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 style="color: red;">Indian Red Cross Society</h1>
+            <p>A voluntary humanitarian organization to protect human life and health. We are part of the International
+                Red Cross and Red Crescent Movement.</p>
+
+        </div>
+    </section>
+
+    <section class="intro-section container">
+        <div class="section-title">
+            <h1>Welcome to Red Cross Society</h1>
+            <div class="underline"></div>
+        </div>
+        <div class="content-grid">
+            <div class="text-box">
+                <p>The Indian Red Cross is a voluntary humanitarian organization to protect human life and health based
+                    in India. It is part of the International Red Cross and Red Crescent Movement, and so shares the
+                    Fundamental Principles of the International Red Cross and Red Crescent Movement.</p>
+                    
+                <p>
+
+
+The Indian Red Cross Society (IRCS) is a leading humanitarian organization dedicated to alleviating human suffering and promoting health, safety, and dignity for all. Guided by the Fundamental Principles of the Red Cross Movement, IRCS provides disaster relief, blood donation services, health programs, and community welfare initiatives across India. With a strong network of volunteers and branches, the Society responds swiftly during emergencies, supports vulnerable communities, and strengthens resilience through training and awareness programs. 
+                </p>
+            </div>
+            <div class="img-box">
+                <img src="images/homoe.jpg"
+                    alt="Humanitarian Work" height="350px" width="600px">
+            </div>
+        </div>
+    </section>
+
+    <section class="key-services container">
+
+
+        <div class="container my-5">
+            <div class="section-title">
+                <h1>Highlights & Key Updates </h1>
+                <div class="underline"></div>
+            </div>
+
+
+            <!-- Notice 1 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    To provide the quotation for purchase of two Tyres (7.50/16)
+                    for Mobile Blood Collection Bus Ambulance No. DL1MA-6351.
+                </div>
+                <div class="notice-meta">
+                    Category: Quotation | Vehicle Maintenance
+                </div>
+            </div>
+
+            <!-- Notice 2 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    Request for quotation for purchase of two Tyres (215/75R-15LT)
+                    for Force Motors Tempo Traveller Blood Transportation Van
+                    No. HR63E-8734.
+                </div>
+                <div class="notice-meta">
+                    Category: Quotation | Blood Transportation Services
+                </div>
+            </div>
+
+            <!-- Notice 3 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    Extension of Date – Notice Inviting Tender for Printing of
+                    Proficiency Certificates in First Aid and Home Nursing
+                    issued by St John Ambulance (India).
+                </div>
+                <div class="notice-meta">
+                    Pre-Bid Meeting: <strong>15th January, 20266</strong><br>
+                    Last Date for Receipt of Bid: <strong>31st January, 20266</strong>
+                </div>
+            </div>
+
+            <!-- Notice 4 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    Letter to Branches for reaffirmation of revised membership fee.
+                </div>
+                <div class="notice-meta">
+                    Effective Date: <strong>15 May 20265</strong>
+                </div>
+            </div>
+
+            <!-- Notice 5 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    Newly renovated duplex flats No. 9 and 10 located at Kaka Nagar,
+                    New Delhi, available for rental. These flats are suitable for
+                    Public Sector Undertakings (PSUs) and Government Departments
+                    requiring residential accommodation.
+                </div>
+                <div class="notice-meta">
+                    Category: Property / Accommodation Notice
+                </div>
+            </div>
+
+            <!-- Notice 6 -->
+            <div class="notice-card">
+                <div class="notice-title">
+                    Representation of Assistants for the grant of pay to the post of
+                    Assistant i.e. ₹18,460/- or minimum/entry pay of the post of
+                    Assistant i.e. ₹17,140/- w.e.f. the date of their promotion
+                    to the post of Assistant.
+                </div>
+                <div class="notice-meta">
+                    Category: Service Matter / Pay Fixation
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION / MISSION SUMMARY -->
+    <section class="impact-cta">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Always Ready to Serve</h2>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">We provide immediate relief in times of
+                disasters and promote health care for the vulnerable communities across India.</p>
+            <a href="membership.html" class="btn-red"
+                style="background: white; color: var(--red); padding: 15px 40px; font-size: 1.1rem;">JOIN THE
+                MOVEMENT</a>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Column 1 -->
+            <div class="footer-col">
+                <img src="images/IRCS-Logo-2.png" alt="Indian Red Cross Society Logo" class="footer-logo">
+                <p>
+                    The Indian Red Cross is a voluntary humanitarian organization with a
+                    network of over 1100 branches throughout the country.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" class="icon fb" aria-label="Facebook"></a>
+                    <a href="#" class="icon tw" aria-label="Twitter"></a>
+                    <a href="#" class="icon ig" aria-label="Instagram"></a>
+                    <a href="#" class="icon yt" aria-label="YouTube"></a>
+                </div>
+
+            </div>
+
+            <!-- Column 2 -->
+            <div class="footer-col">
+                <h4>Branch Portal</h4>
+                <ul>
+                    <li><a href="about-us.html">Our History</a></li>
+                    <li><a href="governance.html">Branch Governance</a></li>
+                    <li><a href="membership.html">Join the Branch</a></li>
+                    <li><a href="blood-camp.html">Blood Donation</a></li>
+                    <li><a href="gallery.html">Photo Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-col">
+                <h4>What We Do</h4>
+                <ul>
+                    <li><a href="disaster-management.html">Disaster Management</a></li>
+                    <li><a href="first-aid.html">First Aid Training</a></li>
+                    <li><a href="youth-program.html">Youth Red Cross</a></li>
+                    <li><a href="health-project.html">Health Care Projects</a></li>
+                    
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="footer-col">
+                <h4>Contact Branch</h4>
+
+                <div class="contact-item">
+                    <span class="text-icon location">📍</span>
+                    <span>
+                        Palacode Main Road, Kaveripattinam 
+                        Krishnagiri, Tamil Nadu 635112 ·
+                    </span>
+                </div>
+
+                <div class="contact-item">
+                    <span class="text-icon phone">☎</span>
+                    <span>9715239585, 9280086212</span>
+                </div>
+
+                <div class="contact-item">
+                    <span class="text-icon email">✉</span>
+                    <span>ircskaveripattinam@gmail.com</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+      <p>© 20266 Indian Red Cross Society – Krishnagiri Taluk Branch. All Rights Reserved.</p>
+      <div class="footer-links">
+         <span class="powered developed by-text">Powered & developed  by</span>
+
+    <a href="" class="powered developed by-item">
+      <img src="images/aspiren-logo.png" alt="Company Logo">
+      
+    </a>
+
+    
+      </div>
+    </div>
+    </footer>
+
+    <!-- Script for mobile menu toggle -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
